@@ -4,29 +4,29 @@ Les moteurs de jeu actuels intègrent des fonctionnalités pour la réalité vir
 
 ## Interfaces immersives de conception
 
-Plusieurs travaux récents explorent des éditeurs VR permettant de modéliser et programmer directement en immersion. Par exemple, **FlowMatic** (Zhang & Oney, 2020) est un outil immersif basé sur une notation graphique *dataflow* en VR : les utilisateurs y composent visuellement le comportement des objets par des blocs reliés, en manipulant directement les primitives de programmation dans l’espace [1](https://github.com/miel-uqac/TheHandExperiment/wiki/_new?wiki%5Bname%5D=_Footer#user-content-fn-1).
+Plusieurs travaux récents explorent des éditeurs VR permettant de modéliser et programmer directement en immersion. Par exemple, **FlowMatic** (Zhang & Oney, 2020) est un outil immersif basé sur une notation graphique *dataflow* en VR : les utilisateurs y composent visuellement le comportement des objets par des blocs reliés, en manipulant directement les primitives de programmation dans l’espace<sup>1</sup>.
 
-D’autres projets combinent bureau et VR. Holm *et al.* (2013) ont conçu un outil hybride où un auteur assemble la scène sur PC (avec programmation visuelle) tandis qu’un second la teste simultanément en réalité virtuelle [2](https://github.com/miel-uqac/TheHandExperiment/wiki/_new?wiki%5Bname%5D=_Footer#user-content-fn-2).
+D’autres projets combinent bureau et VR. Holm *et al.* (2013) ont conçu un outil hybride où un auteur assemble la scène sur PC (avec programmation visuelle) tandis qu’un second la teste simultanément en réalité virtuelle<sup>2</sup>.
 
-Dans la même veine, **BlenderCAVE** (Katz, 2013) étend le moteur Blender à la VR : il sert de « graphe de scène » stéréoscopique multi-utilisateur, permettant aux concepteurs de tirer profit de l’éditeur Blender (scène, logique, physique) *depuis* un casque VR [3](https://github.com/miel-uqac/TheHandExperiment/wiki/_new?wiki%5Bname%5D=_Footer#user-content-fn-3).
+Dans la même veine, **BlenderCAVE** (Katz, 2013) étend le moteur Blender à la VR : il sert de « graphe de scène » stéréoscopique multi-utilisateur, permettant aux concepteurs de tirer profit de l’éditeur Blender (scène, logique, physique) *depuis* un casque VR<sup>3</sup>.
 
-Enfin, des études se penchent sur des interfaces immersives simplifiées : Eroglu *et al.* (2024) proposent le **modulation mapping**, une programmation visuelle immersive allégée où l’on relie des sources d’entrée aux propriétés d’objets (valeurs modulables) par simple tracé de connexion dans la scène [4](https://github.com/miel-uqac/TheHandExperiment/wiki/_new?wiki%5Bname%5D=_Footer#user-content-fn-4).
+Enfin, des études se penchent sur des interfaces immersives simplifiées : Eroglu *et al.* (2024) proposent le **modulation mapping**, une programmation visuelle immersive allégée où l’on relie des sources d’entrée aux propriétés d’objets (valeurs modulables) par simple tracé de connexion dans la scène<sup>4</sup>.
 
-Ces travaux montrent que l’édition en VR favorise des interactions naturelles (voix, gestes, manipulation d’objets) et ouvre la voie à des outils de création plus intuitifs. De plus, l’intégration de l’IA générative est explorée : Vachha (2024) décrit **Dreamcrafter**, un système d’édition de scènes 3D en VR combinant IA (NeRF, 3D Gaussian Splatting) et multiples modes d’entrée (langage naturel, gestuelle, *proxy* pour réduire la latence) [5](https://github.com/miel-uqac/TheHandExperiment/wiki/_new?wiki%5Bname%5D=_Footer#user-content-fn-5).
+Ces travaux montrent que l’édition en VR favorise des interactions naturelles (voix, gestes, manipulation d’objets) et ouvre la voie à des outils de création plus intuitifs. De plus, l’intégration de l’IA générative est explorée : Vachha (2024) décrit **Dreamcrafter**, un système d’édition de scènes 3D en VR combinant IA (NeRF, 3D Gaussian Splatting) et multiples modes d’entrée (langage naturel, gestuelle, *proxy* pour réduire la latence)<sup>5</sup>.
 
 ## Programmation immersive en VR
 
 D’autres recherches ciblent la partie codage et logique de jeu en VR. L’idée est de développer un jeu VR « entièrement dans la VR » : éditer les scripts, configurer la logique de jeu et tester sans retour à l’écran plat.
 
-Par exemple, Kao *et al.* (2020) présentent **Hack.VR**, un jeu pédagogique en VR qui illustre plusieurs approches de programmation immersive (notation par blocs, choix multiples de snippets, visualisation de code) en environnement gamifié [6](https://github.com/miel-uqac/TheHandExperiment/wiki/_new?wiki%5Bname%5D=_Footer#user-content-fn-6).
+Par exemple, Kao *et al.* (2020) présentent **Hack.VR**, un jeu pédagogique en VR qui illustre plusieurs approches de programmation immersive (notation par blocs, choix multiples de snippets, visualisation de code) en environnement gamifié<sup>6</sup>.
 
-Geier *et al.* (2022) ont mis au point un prototype d’IDE « VR-native » à retour continu : le programmeur écrit du code (Smalltalk), voit le monde VR se mettre à jour immédiatement, et manipule classes/méthodes par simple déplacement d’objets 3D [7](https://github.com/miel-uqac/TheHandExperiment/wiki/_new?wiki%5Bname%5D=_Footer#user-content-fn-7).
+Geier *et al.* (2022) ont mis au point un prototype d’IDE « VR-native » à retour continu : le programmeur écrit du code (Smalltalk), voit le monde VR se mettre à jour immédiatement, et manipule classes/méthodes par simple déplacement d’objets 3D<sup>7</sup>.
 
-Plus récemment, Giannaccari *et al.* (2025) étudient la maintenance de code en VR. Ils représentent classes et méthodes comme des « glyphes » 3D dans un espace VR, utilisant une métaphore de ville : le programmeur peut saisir et déplacer des glyphes (objets) pour effectuer des refactorings dans le monde virtuel [8](https://github.com/miel-uqac/TheHandExperiment/wiki/_new?wiki%5Bname%5D=_Footer#user-content-fn-8).
+Plus récemment, Giannaccari *et al.* (2025) étudient la maintenance de code en VR. Ils représentent classes et méthodes comme des « glyphes » 3D dans un espace VR, utilisant une métaphore de ville : le programmeur peut saisir et déplacer des glyphes (objets) pour effectuer des refactorings dans le monde virtuel<sup>8</sup>.
 
 Incarnation et perspectives utilisateur
 
-Une autre dimension clé de l'expérience en VR concerne l'incarnation et la perspective utilisateur. Une étude récente (2025) explore l’impact de la vue à la première personne vs troisième personne sur la navigation et le sentiment d’incarnation. Les auteurs comparent trois niveaux de réalisme des avatars (abstrait, générique, réaliste en nuage de points). Ils concluent que la première personne reste la plus efficace pour les tâches de navigation, sauf si la vue à la troisième personne est accompagnée d’un avatar très réaliste. Cela souligne l’importance de la représentation de soi pour renforcer la présence et la performance dans les environnements immersifs [9](https://github.com/miel-uqac/TheHandExperiment/wiki/_new?wiki%5Bname%5D=_Footer#user-content-fn-9).
+Une autre dimension clé de l'expérience en VR concerne l'incarnation et la perspective utilisateur. Une étude récente (2025) explore l’impact de la vue à la première personne vs troisième personne sur la navigation et le sentiment d’incarnation. Les auteurs comparent trois niveaux de réalisme des avatars (abstrait, générique, réaliste en nuage de points). Ils concluent que la première personne reste la plus efficace pour les tâches de navigation, sauf si la vue à la troisième personne est accompagnée d’un avatar très réaliste. Cela souligne l’importance de la représentation de soi pour renforcer la présence et la performance dans les environnements immersifs<sup>9</sup>.
 
 ## Synthèse et perspectives
 
