@@ -24,6 +24,10 @@ Geier *et al.* (2022) ont mis au point un prototype d’IDE « VR-native » à r
 
 Plus récemment, Giannaccari *et al.* (2025) étudient la maintenance de code en VR. Ils représentent classes et méthodes comme des « glyphes » 3D dans un espace VR, utilisant une métaphore de ville : le programmeur peut saisir et déplacer des glyphes (objets) pour effectuer des refactorings dans le monde virtuel [8](https://github.com/miel-uqac/TheHandExperiment/wiki/_new?wiki%5Bname%5D=_Footer#user-content-fn-8).
 
+Incarnation et perspectives utilisateur
+
+Une autre dimension clé de l'expérience en VR concerne l'incarnation et la perspective utilisateur. Une étude récente (2025) explore l’impact de la vue à la première personne vs troisième personne sur la navigation et le sentiment d’incarnation. Les auteurs comparent trois niveaux de réalisme des avatars (abstrait, générique, réaliste en nuage de points). Ils concluent que la première personne reste la plus efficace pour les tâches de navigation, sauf si la vue à la troisième personne est accompagnée d’un avatar très réaliste. Cela souligne l’importance de la représentation de soi pour renforcer la présence et la performance dans les environnements immersifs [9](https://github.com/miel-uqac/TheHandExperiment/wiki/_new?wiki%5Bname%5D=_Footer#user-content-fn-9).
+
 ## Synthèse et perspectives
 
 Ces travaux illustrent les pistes explorées pour un développement de jeux VR entièrement immersif. Les technologies clefs incluent :
@@ -37,6 +41,7 @@ Ces travaux illustrent les pistes explorées pour un développement de jeux VR e
 * La VR apporte un *environnement élargi* propice à l’exploration (disposition libre des éléments).
 * Les retours immédiats sont très appréciés des développeurs.
 * Les interactions immersives sont intuitives mais encore limitées en précision et en productivité.
+* La perspective à la première personne est souvent préférable en VR : comme le montrent Medeiros et al. (2018), la vue à la troisième personne nuit à la navigation naturelle et à la perception spatiale en immersion
 * L'édition VR combinée au bureau reste, pour l’instant, la solution la plus viable.
 
 ---
@@ -58,3 +63,5 @@ Ces travaux illustrent les pistes explorées pour un développement de jeux VR e
 7: Geier, D., et al. (2022). Immersive Smalltalk: Live coding in VR. *IEEE Software*.
 
 8: Giannaccari, C., et al. (2025). VR Glyph Cities: Visual code maintenance in immersive environments. *ICSE SEIS*.
+
+9: Medeiros, D., dos Anjos, R. K., Mendes, D., Pereira, J. M., Raposo, A., & Jorge, J. (2018). Keep my head on my shoulders! Why third-person is bad for navigation in VR. VRST 2018, Article 16, 1–10. ACM.
