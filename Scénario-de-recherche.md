@@ -49,3 +49,41 @@ Le même participant refait les mêmes tâches (dans un ordre différent avec di
 * Certains socles sont cachés derrière des murs.
 
 * Le joueur doit se déplacer ou ajuster son point de vue.
+
+**Compétences mobilisées** : repérage spatial, mémoire, précision motrice
+
+#### Tâche 2 : Débogage d'une erreur visuelle
+
+**Objectif** : Trouver une erreur dans une scène construite (ex : un objet mal orienté, mal aligné, ou désynchronisé).
+
+**Détail** :
+
+* 5 objets sont disposés de manière presque identique, sauf un.
+
+* Le joueur doit identifier et corriger l’objet fautif.
+
+**Compétences mobilisées** : observation, comparaison visuelle, repérage d’erreur
+
+#### Tâche 3 : Interaction indirecte (hors champ de vision)
+
+**Objectif** : Intéragir avec un objet dont l'effet n'est pas dans le champ de vision.
+
+**Détail** :
+
+* Le joueur doit manipuler un objet qui a une réaction en dehors du champ de vision, derrière le participant par exemple.
+
+* Il peut utiliser des écrans pour voir ce qu'il se passe derrière lui.
+
+**Compétences mobilisées** : projection mentale, coordination œil-main, adaptation à l’interface
+
+#### Tâche 4 : Reproduction d’une structure mémorisée
+
+**Objectif** : Reproduire un petit agencement 3D vu au début du test.
+
+**Détail** :
+
+* Un modèle est montré 5 secondes au début (ex : empilement de blocs).
+
+* Le joueur doit ensuite le recréer sans revoir l’exemple.
+
+**Compétences mobilisées** : mémoire visuo-spatiale, construction 3D
