@@ -52,6 +52,8 @@ Le même participant refait les mêmes tâches (dans un ordre différent avec di
 
 **Compétences mobilisées** : repérage spatial, mémoire, précision motrice
 
+---
+
 ### Tâche 2 : Débogage d'une erreur visuelle
 
 **Objectif** : Trouver une erreur dans une scène construite (ex : un objet mal orienté, mal aligné, ou désynchronisé).
@@ -64,6 +66,8 @@ Le même participant refait les mêmes tâches (dans un ordre différent avec di
 
 **Compétences mobilisées** : observation, comparaison visuelle, repérage d’erreur
 
+---
+
 ### Tâche 3 : Interaction indirecte (hors champ de vision)
 
 **Objectif** : Intéragir avec un objet dont l'effet n'est pas dans le champ de vision.
@@ -75,6 +79,8 @@ Le même participant refait les mêmes tâches (dans un ordre différent avec di
 * Il peut utiliser des écrans pour voir ce qu'il se passe derrière lui.
 
 **Compétences mobilisées** : projection mentale, coordination œil-main, adaptation à l’interface
+
+---
 
 ### Tâche 4 : Reproduction d’une structure mémorisée
 
