@@ -93,3 +93,19 @@ Le même participant refait les mêmes tâches (dans un ordre différent avec di
   * Le joueur doit ensuite le recréer sans revoir l’exemple.
 
 **Compétences mobilisées** : mémoire visuo-spatiale, construction 3D
+
+## Données à mesurer
+
+**Quantitatif :** Temps de réalisation et nombres d'erreurs
+
+**Qualitatif :** Questionnaire post-tâche
+
+**Observations :** Observations faites durant le test, comparaisons entre les deux conditions
+
+## Hypothèses
+
+* Les aides visuelles aident à compléter les tâches plus facilement et plus rapidement
+
+* Les vues secondaires peuvent d'abord désaçonner les participants mais ils s'habituent au fur et à mesure
+
+* Les différents points de vue rendent la réalisation des tâches plus confortable
