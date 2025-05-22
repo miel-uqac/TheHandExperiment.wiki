@@ -24,7 +24,7 @@ Geier *et al.* (2022) ont mis au point un prototype d’IDE « VR-native » à r
 
 Plus récemment, Giannaccari *et al.* (2025) étudient la maintenance de code en VR. Ils représentent classes et méthodes comme des « glyphes » 3D dans un espace VR, utilisant une métaphore de ville : le programmeur peut saisir et déplacer des glyphes (objets) pour effectuer des refactorings dans le monde virtuel<sup>8</sup>.
 
-Incarnation et perspectives utilisateur
+## Incarnation et perspectives utilisateur
 
 Une autre dimension clé de l'expérience en VR concerne l'incarnation et la perspective utilisateur. Une étude récente (2025) explore l’impact de la vue à la première personne vs troisième personne sur la navigation et le sentiment d’incarnation. Les auteurs comparent trois niveaux de réalisme des avatars (abstrait, générique, réaliste en nuage de points). Ils concluent que la première personne reste la plus efficace pour les tâches de navigation, sauf si la vue à la troisième personne est accompagnée d’un avatar très réaliste. Cela souligne l’importance de la représentation de soi pour renforcer la présence et la performance dans les environnements immersifs<sup>9</sup>.
 
